@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server built with TypeScript and Node.js, designed to provide basic math operations and a greeting resource for AI assistants and tool integrations.
 
+<a href="https://glama.ai/mcp/servers/@codewithmsunke/MCPMathTools">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@codewithmsunke/MCPMathTools/badge" alt="Math Server MCP server" />
+</a>
+
 ## Features
 - Addition, Subtraction, Multiplication, Division (with division-by-zero error handling)
 - Square and Square Root (with error handling for negative input, and results rounded to two decimals)
